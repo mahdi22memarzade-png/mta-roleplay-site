@@ -1,0 +1,304 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OCTA ROLEPLAY | MTA</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background: #090909;
+    color: #fff;
+    line-height: 1.9;
+}
+
+header {
+    background: #111;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #b58b32;
+}
+
+.logo {
+    color: #d6aa48;
+    font-size: 23px;
+    font-weight: bold;
+    direction: ltr;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 13px;
+}
+
+nav a:hover {
+    color: #e4b64f;
+}
+
+.hero {
+    min-height: 430px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+    background:
+    radial-gradient(ellipse at center, #493713 0%, #17130b 40%, #090909 80%);
+    border-bottom: 1px solid #493713;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 7vw, 65px);
+    color: #e5b64e;
+    letter-spacing: 5px;
+    direction: ltr;
+}
+
+.hero p {
+    color: #ccc;
+    margin: 12px 0 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #d6aa48;
+    color: #111;
+    padding: 11px 30px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #f0cc76;
+    transform: translateY(-2px);
+}
+
+section {
+    padding: 55px 8%;
+}
+
+.section-title {
+    text-align: center;
+    color: #e1b34d;
+    font-size: 25px;
+    margin-bottom: 30px;
+}
+
+.about {
+    text-align: center;
+    color: #ccc;
+}
+
+.rules {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 15px;
+}
+
+.rule, .staff-card {
+    background: #151515;
+    border: 1px solid #302719;
+    padding: 18px;
+    border-radius: 9px;
+}
+
+.rule h3, .staff-card h3 {
+    color: #dfb34e;
+    margin-bottom: 8px;
+}
+
+.rule p, .staff-card p {
+    color: #ccc;
+    font-size: 14px;
+}
+
+.staff {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.staff-card {
+    text-align: center;
+}
+
+.rank {
+    color: #d5aa4b;
+    font-size: 13px;
+    direction: ltr;
+}
+
+.name {
+    direction: ltr;
+    font-size: 17px;
+}
+
+footer {
+    background: #111;
+    border-top: 1px solid #493713;
+    text-align: center;
+    padding: 25px;
+    color: #999;
+    font-size: 13px;
+}
+
+@media(max-width:600px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 0 5px;
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 350px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">OCTA ROLEPLAY</div>
+
+    <nav>
+        <a href="#home">خانه</a>
+        <a href="#about">درباره ما</a>
+        <a href="#rules">قوانین</a>
+        <a href="#staff">مدیریت</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>OCTA ROLEPLAY</h1>
+    <p>داستان خودت را در شهر خودت بساز!</p>
+
+    <a class="btn" href="mtasa://YOUR_SERVER_IP:22003">
+        ورود به سرور
+    </a>
+</div>
+
+<section id="about">
+    <h2 class="section-title">درباره سرور</h2>
+    <div class="about">
+        به OCTA ROLEPLAY خوش آمدید.
+        <br>
+        اینجا می‌توانید تجربه‌ای متفاوت از زندگی مجازی،
+        نقش‌آفرینی و تعامل با دیگر بازیکنان داشته باشید.
+    </div>
+</section>
+
+<section id="rules">
+    <h2 class="section-title">قوانین سرور</h2>
+
+    <div class="rules">
+
+        <div class="rule">
+            <h3>RolePlay</h3>
+            <p>تمام بازیکنان باید نقش شخصیت خود را به شکل منطقی و واقعی ایفا کنند.</p>
+        </div>
+
+        <div class="rule">
+            <h3>Meta Gaming (MG)</h3>
+            <p>استفاده از اطلاعات خارج از بازی برای تصمیم‌گیری داخل بازی ممنوع است.</p>
+        </div>
+
+        <div class="rule">
+            <h3>Power Gaming (PG)</h3>
+            <p>انجام کارهای غیرواقعی و تحمیل نتیجه غیرمنطقی به دیگران ممنوع است.</p>
+        </div>
+
+        <div class="rule">
+            <h3>Death Matching (DM)</h3>
+            <p>آسیب زدن یا حمله بدون دلیل منطقی در نقش‌آفرینی ممنوع است.</p>
+        </div>
+
+        <div class="rule">
+            <h3>Fear RolePlay</h3>
+            <p>بازیکنان باید در موقعیت‌های خطرناک رفتار متناسب با ترس و شرایط شخصیت خود داشته باشند.</p>
+        </div>
+
+        <div class="rule">
+            <h3>Revenge Kill (RK)</h3>
+            <p>بازگشت برای انتقام‌گیری بر اساس اتفاقی که شخصیت در زندگی قبلی خود تجربه کرده، ممنوع است.</p>
+        </div>
+
+        <div class="rule">
+            <h3>Combat Log</h3>
+            <p>خروج عمدی از بازی برای فرار از موقعیت‌های نقش‌آفرینی ممنوع است.</p>
+        </div>
+
+        <div class="rule">
+            <h3>Non RP</h3>
+            <p>رفتارهای غیرمنطقی و خارج از چارچوب نقش‌آفرینی ممنوع است.</p>
+        </div>
+
+        <div class="rule">
+            <h3>استفاده از باگ</h3>
+            <p>استفاده عمدی از باگ‌ها و ابزارهای غیرمجاز برای کسب مزیت ممنوع است.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="staff">
+    <h2 class="section-title">مدیریت سرور</h2>
+
+    <div class="staff">
+
+        <div class="staff-card">
+            <h3>OWNER</h3>
+            <p class="name">Amirreza Nikbin</p>
+        </div>
+
+        <div class="staff-card">
+            <h3>OWNER</h3>
+            <p class="name">Ramin Shakeri</p>
+        </div>
+
+        <div class="staff-card">
+            <h3>CO OWNER</h3>
+            <p class="name">Hossein Faramine</p>
+        </div>
+
+        <div class="staff-card">
+            <h3>FACTION MANAGER</h3>
+            <p class="name">Mahdi Memarzade</p>
+        </div>
+
+        <div class="staff-card">
+            <h3>FACTION MANAGER</h3>
+            <p class="name">Hesam Abdi</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    OCTA ROLEPLAY © 2026
+    <br>
+    All Rights Reserved.
+</footer>
+
+</body>
+  </html>
+  
